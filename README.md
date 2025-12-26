@@ -40,6 +40,14 @@ Inventory Management System built using ASP.NET Core MVC and Web API.
 ### Product Delete Page
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d98032dd-5680-4894-a34f-b5fdfaa4f04f" />
 
+
+## API List pages
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1aea0606-dbeb-46ea-89ff-6d3e86394dde" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5ee88545-27b7-4a1b-bc64-d9db5b796e8b" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1b930881-aef7-4668-be54-37558b1d74fe" />
+
+
+
 ## Future Enhancements
 - Authentication & Authorization
 - Role-based access
